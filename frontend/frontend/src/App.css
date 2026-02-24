@@ -1,0 +1,502 @@
+/* =========================================
+   UNIQUE COLORFUL THEMES
+   ========================================= */
+
+/* Global Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+/* Sticky Header (Neutral Dark for Contrast) */
+.app-header {
+  background: #1a202c;
+  /* Slick Dark Header */
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.app-title {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.app-nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.app-nav a {
+  color: #a0aec0;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.app-nav a:hover {
+  color: #63b3ed;
+}
+
+/* =========================================
+   1. HOME PAGE: VIBRANT PURPLE/INDIGO
+   ========================================= */
+.home-container {
+  min-height: 90vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  /* Purple Gradient */
+  color: white;
+  text-align: center;
+}
+
+.home-container h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.home-container p {
+  font-size: 1.5rem;
+  opacity: 0.9;
+  max-width: 600px;
+}
+
+
+/* =========================================
+   2. SHOP (PRODUCTS): FRESH BLUE/CYAN
+   ========================================= */
+.product-container.shop-page {
+  background: #ebf8ff;
+  /* Light Blue Background */
+  min-height: 100vh;
+  padding: 3rem;
+}
+
+.product-container.shop-page h2 {
+  color: #2b6cb0;
+  /* Deep Blue Title */
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Shop Layout */
+.product-layout {
+  display: flex;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.sidebar {
+  flex: 0 0 250px;
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 15px -3px rgba(66, 153, 225, 0.2);
+  /* Blue Shadow */
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.sidebar h3 {
+  color: #2c5282;
+  margin-top: 0;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.category-list li {
+  padding: 0.8rem;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #4a5568;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.category-list li:hover {
+  background: #bee3f8;
+  color: #2b6cb0;
+}
+
+.category-list li.active {
+  background: #3182ce;
+  color: white;
+  box-shadow: 0 4px 6px rgba(49, 130, 206, 0.4);
+}
+
+.filters {
+  background: white;
+  padding: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.filters input,
+.filters select {
+  padding: 0.8rem;
+  border: 2px solid #bee3f8;
+  border-radius: 8px;
+  flex: 1;
+  outline: none;
+}
+
+.filters input:focus {
+  border-color: #3182ce;
+}
+
+/* Blue Themed Cards */
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  border-top: 5px solid #4299e1;
+  /* Blue Accent */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+.product-card strong {
+  font-size: 1.3rem;
+  color: #2d3748;
+  margin-top: 0.5rem;
+}
+
+.product-card .price {
+  font-size: 1.5rem;
+  color: #3182ce;
+  font-weight: 800;
+  margin: 0.5rem 0;
+}
+
+.product-card .category-badge {
+  background: #ebf8ff;
+  color: #2b6cb0;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  width: fit-content;
+  margin-bottom: 1rem;
+}
+
+.btn-add {
+  background: #3182ce;
+  color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: auto;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+.btn-add:hover {
+  background: #2b6cb0;
+}
+
+
+/* =========================================
+   3. ADD PRODUCT (ADMIN): MINT/GREEN NATURE THEME
+   ========================================= */
+.product-container.add-product-page {
+  background: #f0fff4;
+  /* Mint Green Background */
+  min-height: 100vh;
+  padding: 3rem;
+}
+
+.product-container.add-product-page h2 {
+  color: #276749;
+  /* Dark Green Title */
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.product-form {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 25px -5px rgba(56, 161, 105, 0.2);
+  /* Green Shadow */
+  max-width: 700px;
+  margin: 0 auto 4rem auto;
+  border: 2px solid #9ae6b4;
+}
+
+.product-form input {
+  padding: 1rem;
+  border: 2px solid #c6f6d5;
+  border-radius: 10px;
+  font-size: 1rem;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.product-form input:focus {
+  border-color: #48bb78;
+  outline: none;
+}
+
+.product-form .btn-add {
+  background: #48bb78;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  width: 100%;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.product-form .btn-add:hover {
+  background: #38a169;
+}
+
+/* List Items in Green Theme */
+.admin-list li {
+  background: white;
+  margin-bottom: 1rem;
+  padding: 1.5rem;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid #48bb78;
+}
+
+
+/* =========================================
+   4. CART: WARM ORANGE/SUNSET THEME
+   ========================================= */
+.cart-container {
+  background: #fffaf0;
+  /* Light Orange Background */
+  min-height: 100vh;
+  padding: 3rem;
+  max-width: 100%;
+}
+
+.cart-container h2 {
+  color: #dd6b20;
+  /* Dark Orange Title */
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.cart-item {
+  background: white;
+  max-width: 900px;
+  margin: 0 auto 1.5rem auto;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 15px -3px rgba(237, 137, 54, 0.2);
+  /* Orange Shadow */
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2rem;
+  border-right: 5px solid #ed8936;
+}
+
+.item-actions input {
+  padding: 0.5rem;
+  width: 70px;
+  text-align: center;
+  border: 2px solid #fbd38d;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #c05621;
+}
+
+.item-actions button {
+  background: #fc8181;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.item-actions button:hover {
+  background: #f56565;
+}
+
+.cart-total {
+  background: #ed8936;
+  /* Solid Orange */
+  color: white;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 3rem;
+  border-radius: 20px;
+  text-align: right;
+  box-shadow: 0 20px 25px -5px rgba(237, 137, 54, 0.4);
+}
+
+.cart-total h3 {
+  font-size: 2.5rem;
+  margin: 0 0 1rem 0;
+}
+
+.btn-checkout {
+  background: white;
+  color: #c05621;
+  padding: 1rem 3rem;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  transition: transform 0.2s;
+}
+
+.btn-checkout:hover {
+  transform: scale(1.05);
+}
+
+
+/* =========================================
+   5. CHECKOUT: ELEGANT TEAL/AQUA
+   ========================================= */
+.checkout-container {
+  background: #e6fffa;
+  /* Light Teal Background */
+  min-height: 100vh;
+  padding: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+}
+
+.checkout-container h2 {
+  color: #285e61;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.checkout-container p {
+  color: #38b2ac;
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+}
+
+.checkout-form {
+  background: white;
+  padding: 3rem;
+  border-radius: 25px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 25px 50px -12px rgba(56, 178, 172, 0.25);
+  /* Teal Shadow */
+  border-top: 8px solid #319795;
+}
+
+.checkout-form input {
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+  border: 2px solid #b2f5ea;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  transition: 0.3s;
+}
+
+.checkout-form input:focus {
+  border-color: #319795;
+}
+
+.checkout-form button {
+  background: linear-gradient(90deg, #319795, #2c7a7b);
+  color: white;
+  width: 100%;
+  padding: 1.25rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(49, 151, 149, 0.4);
+}
+
+.checkout-form button:hover {
+  filter: brightness(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    position: static;
+    margin-bottom: 2rem;
+  }
+
+  .cart-item {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .item-actions {
+    justify-content: center;
+  }
+
+  .shop-list .product-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
